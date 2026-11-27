@@ -37,3 +37,9 @@ This section supplements the maintainer-authored README above. The original text
 - Taking a screen break after a long study session
 - Tracking screen-time patterns across a workday
 - Exploring reminders for prolonged near-screen activity
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
